@@ -83,6 +83,12 @@ Everything profiled for Acast is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Acast Webhooks](https://apis.io/asyncapis/acast/acast-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -151,6 +157,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.acast.com)
 - [Documentation](https://developers.acast.com/)
+- [Getting started](https://learn.acast.com/en/articles/5823479-getting-started-with-headliner)
 - [API reference](https://learn.acast.com/)
 - [Pricing](https://www.acast.com/en/pricing)
 - [Blog](https://www.acast.com/en/blog)
