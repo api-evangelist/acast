@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Acast is a podcast hosting, distribution, and advertising marketplace that helps creators publish shows, distribute to every major listening platform, and monetize through dynamic ad insertion and sponsorships. Acast exposes a documented public Publishing API for programmatically managing shows and episodes - listing shows and episodes, fetching details, and creating, updating, and deleting episodes - plus placing ad markers and receiving webhook notifications for events like new episode publications. The API is documented openly at developers.acast.com, but access is gated - an X-API-Key credential is issued by Acast's customer success team to accounts on the Ace plan or in the Acast Creator Network.
+Acast is a global podcast monetization platform that empowers creators to publish, distribute, and earn from their audio content. Through its suite of tools, podcasters can host shows, reach listeners on major platforms, and generate revenue via dynamic ad insertion, sponsorships, and subscription models. The company offers a public Publishing API that lets developers programmatically manage shows and episodes, place ad markers, and receive webhook notifications for events such as new episode releases. While the API documentation is openly available at developers.acast.com, access requires an API key provided by Acast’s customer success team for eligible accounts.
 
 **Areas:** Podcasts · Podcast Hosting · Publishing · Advertising · Monetization · Media · Audio
 
@@ -88,6 +88,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Acast Agentic Access](https://apis.io/agentic-access/acast/acast-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [AdMarkers](https://apis.io/schemas/acast/acast-ad-markers/)
+- [Episode](https://apis.io/schemas/acast/acast-episode/)
+- [EpisodeCreate](https://apis.io/schemas/acast/acast-episode-create/)
+- [EpisodeUpdate](https://apis.io/schemas/acast/acast-episode-update/)
+- [Show](https://apis.io/schemas/acast/acast-show/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Acast Context](https://apis.io/jsonld/acast/acast-context/)
 
 #### Collections (3)
 
@@ -135,22 +151,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.acast.com)
 - [Documentation](https://developers.acast.com/)
+- [API reference](https://learn.acast.com/)
+- [Pricing](https://www.acast.com/en/pricing)
 - [Blog](https://www.acast.com/en/blog)
+- [Security](https://security.acast.com)
+- [Terms of service](https://www.acast.com/en/legal/terms-and-conditions-for-studio-rental-at-acast-studios-london)
+- [Privacy policy](https://www.acast.com/en/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 29.3** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 28.2** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 47.1 |
-| Contract governance | 13.6 |
-| Operational transparency | 16.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 18.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 6.4 |
+| Access clarity | 7.9 |
 
-**Agent readiness 23.9** — agent-aware
+**Agent readiness 19.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +181,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
+| Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -175,10 +196,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
